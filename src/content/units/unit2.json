@@ -1,0 +1,154 @@
+{
+  "id": "u2",
+  "number": 2,
+  "title": "A school day",
+  "topic": "Schule, Schulfächer, Tagesablauf",
+  "vocab": [
+    { "id": "u2-v01", "en": "subject", "de": "Schulfach", "example": "My favourite subject is art." },
+    { "id": "u2-v02", "en": "timetable", "de": "Stundenplan", "example": "Let's look at the timetable." },
+    { "id": "u2-v03", "en": "lesson", "de": "Unterrichtsstunde", "example": "The first lesson starts at 8.45." },
+    { "id": "u2-v04", "en": "break", "de": "Pause", "example": "We play football at break." },
+    { "id": "u2-v05", "en": "lunch break", "de": "Mittagspause", "example": "The lunch break is an hour long." },
+    { "id": "u2-v06", "en": "homework", "de": "Hausaufgaben", "example": "We've got a lot of homework." },
+    { "id": "u2-v07", "en": "school uniform", "de": "Schuluniform", "alt": ["uniform"], "example": "Do you have to wear a school uniform?" },
+    { "id": "u2-v08", "en": "tie", "de": "Krawatte", "example": "The tie is blue and yellow." },
+    { "id": "u2-v09", "en": "form tutor", "de": "Klassenlehrer/in", "example": "Our form tutor is Mr Shaw." },
+    { "id": "u2-v10", "en": "head teacher", "de": "Schulleiter/in", "alt": ["headteacher", "head"], "example": "The head teacher talked to the parents." },
+    { "id": "u2-v11", "en": "assembly", "de": "Versammlung (aller Schüler/innen)", "example": "We have assembly on Mondays." },
+    { "id": "u2-v12", "en": "registration", "de": "Anwesenheitskontrolle", "example": "Registration is at 8.40." },
+    { "id": "u2-v13", "en": "canteen", "de": "Kantine, Mensa", "example": "I have lunch in the canteen." },
+    { "id": "u2-v14", "en": "maths", "de": "Mathe", "example": "We've got maths first." },
+    { "id": "u2-v15", "en": "science", "de": "Naturwissenschaft", "example": "Science is my favourite subject." },
+    { "id": "u2-v16", "en": "history", "de": "Geschichte", "example": "In history we learn about the Romans." },
+    { "id": "u2-v17", "en": "geography", "de": "Erdkunde", "example": "We need an atlas for geography." },
+    { "id": "u2-v18", "en": "PE", "de": "Sportunterricht", "alt": ["P.E.", "physical education"], "example": "We play hockey in PE." },
+    { "id": "u2-v19", "en": "RE", "de": "Religionsunterricht", "alt": ["R.E.", "religious education"], "example": "We've got RE after break." },
+    { "id": "u2-v20", "en": "art", "de": "Kunst", "example": "We painted pictures in art." },
+    { "id": "u2-v21", "en": "music", "de": "Musik", "example": "In music we sing a lot." },
+    { "id": "u2-v22", "en": "drama", "de": "Theater (als Fach), Schauspiel", "example": "The drama club is putting on a play." },
+    { "id": "u2-v23", "en": "club", "de": "AG, Verein, Klub", "example": "I'm in the chess club." },
+    { "id": "u2-v24", "en": "test", "de": "Klassenarbeit, Test", "example": "We've got a maths test tomorrow." },
+    { "id": "u2-v25", "en": "mark", "de": "Note (Zensur)", "example": "I got a good mark in English." },
+    { "id": "u2-v26", "en": "to revise", "de": "wiederholen, lernen (für eine Prüfung)", "example": "I need to revise for the test." },
+    { "id": "u2-v27", "en": "to be late", "de": "zu spät sein", "example": "Sorry I'm late!" },
+    { "id": "u2-v28", "en": "to be on time", "de": "pünktlich sein", "example": "The bus was on time." },
+    { "id": "u2-v29", "en": "to wake up", "de": "aufwachen", "example": "I wake up at half past six." },
+    { "id": "u2-v30", "en": "to get up", "de": "aufstehen", "example": "I get up at seven." },
+    { "id": "u2-v31", "en": "to get dressed", "de": "sich anziehen", "example": "I get dressed and have breakfast." },
+    { "id": "u2-v32", "en": "to catch the bus", "de": "den Bus erwischen / nehmen", "example": "I catch the bus at 7.45." },
+    { "id": "u2-v33", "en": "to miss", "de": "verpassen; vermissen", "example": "I missed the bus!" },
+    { "id": "u2-v34", "en": "pupil", "de": "Schüler/in", "alt": ["student"], "example": "There are 1,200 pupils at the school." },
+    { "id": "u2-v35", "en": "classroom", "de": "Klassenzimmer", "example": "Our classroom is on the first floor." },
+    { "id": "u2-v36", "en": "corridor", "de": "Flur, Gang", "example": "Don't run in the corridor!" },
+    { "id": "u2-v37", "en": "rule", "de": "Regel", "example": "The school has a lot of rules." },
+    { "id": "u2-v38", "en": "to be allowed to", "de": "dürfen", "example": "We aren't allowed to use phones." },
+    { "id": "u2-v39", "en": "to have to", "de": "müssen", "example": "We have to wear a tie." },
+    { "id": "u2-v40", "en": "detention", "de": "Nachsitzen", "example": "He got a detention for being late." },
+    { "id": "u2-v41", "en": "strict", "de": "streng", "example": "Our maths teacher is very strict." },
+    { "id": "u2-v42", "en": "difficult", "de": "schwierig", "alt": ["hard"], "example": "The test was difficult." },
+    { "id": "u2-v43", "en": "easy", "de": "leicht, einfach", "example": "The homework was easy." },
+    { "id": "u2-v44", "en": "important", "de": "wichtig", "example": "This is an important rule." },
+    { "id": "u2-v45", "en": "interesting", "de": "interessant", "example": "History is very interesting." },
+    { "id": "u2-v46", "en": "useful", "de": "nützlich", "example": "English is a useful subject." },
+    { "id": "u2-v47", "en": "to be good at", "de": "gut sein in", "example": "I'm good at maths." },
+    { "id": "u2-v48", "en": "to be bad at", "de": "schlecht sein in", "example": "I'm bad at drawing." },
+    { "id": "u2-v49", "en": "the day after tomorrow", "de": "übermorgen", "example": "The trip is the day after tomorrow." },
+    { "id": "u2-v50", "en": "to be going to", "de": "werden, vorhaben (Zukunft)", "example": "I'm going to join the drama club." }
+  ],
+  "grammar": [
+    {
+      "id": "u2-g-goingto",
+      "title": "Going to-future",
+      "explanation": [
+        "Mit going to sagst du, was jemand vorhat oder geplant hat – oder was gleich sicher passiert, weil man es schon sieht.",
+        "Form: am / is / are + going to + Grundform. I'm going to play. She's going to visit. They're going to watch.",
+        "Verneinung: I'm not going to … / He isn't going to … / We aren't going to …",
+        "Fragen: Are you going to …? Is she going to …? Kurzantworten: Yes, I am. / No, she isn't."
+      ],
+      "examples": [
+        { "en": "I'm going to join the drama club.", "de": "Ich werde / habe vor, der Theater-AG beizutreten." },
+        { "en": "It's going to rain. Look at the clouds!", "de": "Es wird gleich regnen. Sieh dir die Wolken an!" },
+        { "en": "Are you going to revise tonight?", "de": "Wirst du heute Abend lernen?" }
+      ],
+      "signalWords": ["tomorrow", "next week / Monday / year", "tonight", "soon", "the day after tomorrow"],
+      "exercises": [
+        { "type": "gap", "id": "u2-gt-01", "sentence": "I ___ going to revise for the test.", "answers": ["am"], "hint": "I → am going to." },
+        { "type": "gap", "id": "u2-gt-02", "sentence": "My sister ___ going to start a new school.", "answers": ["is"], "hint": "My sister = she → is going to." },
+        { "type": "gap", "id": "u2-gt-03", "sentence": "We ___ going to play hockey in PE.", "answers": ["are"], "hint": "We → are going to." },
+        { "type": "gap", "id": "u2-gt-04", "sentence": "Tom ___ (play) football after school.", "answers": ["is going to play", "'s going to play"], "hint": "is + going to + Grundform." },
+        { "type": "gap", "id": "u2-gt-05", "sentence": "They ___ (not / wear) their uniforms on the trip.", "answers": ["aren't going to wear", "are not going to wear", "'re not going to wear"], "hint": "Verneinung: aren't going to + Grundform." },
+        { "type": "gap", "id": "u2-gt-06", "sentence": "___ you going to join a club?", "answers": ["Are"], "hint": "Frage mit you: Are you going to …?" },
+        { "type": "gap", "id": "u2-gt-07", "sentence": "Is Emma going to come? – No, she ___.", "answers": ["isn't", "is not"], "hint": "Kurzantwort: No, she isn't." },
+        { "type": "choice", "id": "u2-gt-08", "question": "Look at those clouds! It ___ rain.", "options": ["is going to", "going to", "goes to"], "correct": 0, "hint": "is + going to – das „is“ darf nicht fehlen." },
+        { "type": "choice", "id": "u2-gt-09", "question": "What ___ you going to do at the weekend?", "options": ["do", "are", "is"], "correct": 1, "hint": "Fragewort + are + you + going to." },
+        { "type": "choice", "id": "u2-gt-10", "question": "I'm going to ___ a new tie.", "options": ["buy", "buying", "bought"], "correct": 0, "hint": "Nach going to steht die Grundform." },
+        { "type": "order", "id": "u2-gt-11", "words": ["going", "to", "We're", "the", "visit", "museum"], "answers": ["We're going to visit the museum"], "hint": "We're + going to + Grundform + Objekt." },
+        { "type": "order", "id": "u2-gt-12", "words": ["are", "What", "to", "going", "you", "eat"], "answers": ["What are you going to eat"], "hint": "Fragewort + are + you + going to + Grundform." },
+        { "type": "fix", "id": "u2-gt-13", "sentence": "She going to call you later.", "answers": ["She's going to call you later.", "She is going to call you later."], "hint": "Das is fehlt: She's going to …" },
+        { "type": "fix", "id": "u2-gt-14", "sentence": "I'm going to played tennis.", "answers": ["I'm going to play tennis.", "I am going to play tennis."], "hint": "Nach going to: Grundform play." }
+      ]
+    },
+    {
+      "id": "u2-g-comp",
+      "title": "Steigerung der Adjektive",
+      "explanation": [
+        "Kurze Adjektive (eine Silbe und solche auf -y): -er / -est. small → smaller → the smallest. Aus -y wird -i: easy → easier → the easiest. Kurzer Vokal + Konsonant: verdoppeln: big → bigger → the biggest. Endet auf -e: nur -r / -st: nice → nicer → the nicest.",
+        "Lange Adjektive (meist zwei oder mehr Silben): more / most. interesting → more interesting → the most interesting.",
+        "Unregelmäßig: good → better → the best. bad → worse → the worst.",
+        "Vergleich: than (als): Maths is easier than science. Gleichheit: as … as: Tom is as tall as Ben."
+      ],
+      "examples": [
+        { "en": "My school is bigger than your school.", "de": "Meine Schule ist größer als deine." },
+        { "en": "Art is the most interesting subject.", "de": "Kunst ist das interessanteste Fach." },
+        { "en": "This is the best day ever!", "de": "Das ist der beste Tag überhaupt!" }
+      ],
+      "signalWords": ["than", "the …-est", "the most", "as … as"],
+      "exercises": [
+        { "type": "gap", "id": "u2-cp-01", "sentence": "Maths is ___ than history.", "answers": ["easier"], "cue": "easy", "hint": "easy → easier (y → i + er)." },
+        { "type": "gap", "id": "u2-cp-02", "sentence": "Our classroom is ___ than yours.", "answers": ["bigger"], "cue": "big", "hint": "big → bigger (g verdoppeln)." },
+        { "type": "gap", "id": "u2-cp-03", "sentence": "Mr Shaw is the ___ teacher at our school.", "answers": ["strictest"], "cue": "strict", "hint": "Superlativ: the strictest." },
+        { "type": "gap", "id": "u2-cp-04", "sentence": "History is ___ than geography.", "answers": ["more interesting"], "cue": "interesting", "hint": "Langes Adjektiv: more interesting." },
+        { "type": "gap", "id": "u2-cp-05", "sentence": "This is the ___ book in the library.", "answers": ["most useful"], "cue": "useful", "hint": "Zweisilbig, nicht auf -y: the most useful." },
+        { "type": "gap", "id": "u2-cp-06", "sentence": "My mark was ___ than my friend's.", "answers": ["better"], "cue": "good", "hint": "good → better (unregelmäßig)." },
+        { "type": "gap", "id": "u2-cp-07", "sentence": "That was the ___ test of the year.", "answers": ["worst"], "cue": "bad", "hint": "bad → worse → the worst." },
+        { "type": "gap", "id": "u2-cp-08", "sentence": "Today is ___ than yesterday.", "answers": ["hotter"], "cue": "hot", "hint": "hot → hotter (t verdoppeln)." },
+        { "type": "choice", "id": "u2-cp-09", "question": "Science is ___ than art.", "options": ["more difficult", "difficulter", "most difficult"], "correct": 0, "hint": "Langes Adjektiv + than: more difficult." },
+        { "type": "choice", "id": "u2-cp-10", "question": "Sam is as tall ___ his brother.", "options": ["than", "as", "like"], "correct": 1, "hint": "Gleichheit: as tall as." },
+        { "type": "choice", "id": "u2-cp-11", "question": "This is the ___ day of my life!", "options": ["happyest", "happiest", "most happy"], "correct": 1, "hint": "happy → the happiest (y → i)." },
+        { "type": "fix", "id": "u2-cp-12", "sentence": "English is more easy than French.", "answers": ["English is easier than French."], "hint": "easy ist kurz (auf -y): easier." },
+        { "type": "fix", "id": "u2-cp-13", "sentence": "My bag is heavier then your bag.", "answers": ["My bag is heavier than your bag."], "hint": "Vergleich mit than (nicht then)." },
+        { "type": "fix", "id": "u2-cp-14", "sentence": "She is the goodest player in the team.", "answers": ["She is the best player in the team.", "She's the best player in the team."], "hint": "good → better → the best." }
+      ]
+    },
+    {
+      "id": "u2-g-poss",
+      "title": "Possessivpronomen: mine, yours, …",
+      "explanation": [
+        "Possessivbegleiter stehen VOR einem Nomen: my bag, your book, our school.",
+        "Possessivpronomen stehen ALLEIN – ohne Nomen danach: The bag is mine. Is this yours?",
+        "my → mine, your → yours, his → his, her → hers, our → ours, their → theirs.",
+        "Frage: Whose …? – Wem gehört …? Whose pencil case is this? – It's hers."
+      ],
+      "examples": [
+        { "en": "This isn't my pen. Is it yours?", "de": "Das ist nicht mein Stift. Ist es deiner?" },
+        { "en": "Whose bag is this? – It's his.", "de": "Wessen Tasche ist das? – Es ist seine." },
+        { "en": "Our classroom is bigger than theirs.", "de": "Unser Klassenzimmer ist größer als ihres." }
+      ],
+      "exercises": [
+        { "type": "gap", "id": "u2-ps-01", "sentence": "This is my ruler. It's ___.", "answers": ["mine"], "hint": "my → mine." },
+        { "type": "gap", "id": "u2-ps-02", "sentence": "Is this your tie? – Yes, it's ___.", "answers": ["mine"], "hint": "Antwort über mich selbst: mine." },
+        { "type": "gap", "id": "u2-ps-03", "sentence": "That's Lucy's phone. It's ___.", "answers": ["hers"], "hint": "Lucy = she → her → hers." },
+        { "type": "gap", "id": "u2-ps-04", "sentence": "These books belong to Jack. They're ___.", "answers": ["his"], "hint": "his bleibt his." },
+        { "type": "gap", "id": "u2-ps-05", "sentence": "That isn't your classroom. It's ___. (we)", "answers": ["ours"], "hint": "our → ours." },
+        { "type": "gap", "id": "u2-ps-06", "sentence": "The twins have got new bikes. The red bikes are ___.", "answers": ["theirs"], "hint": "their → theirs." },
+        { "type": "gap", "id": "u2-ps-07", "sentence": "___ jacket is this? – It's Tom's.", "answers": ["Whose"], "hint": "Wessen …? → Whose …?" },
+        { "type": "choice", "id": "u2-ps-08", "question": "Is this ___ pencil case?", "options": ["yours", "your", "you"], "correct": 1, "hint": "Vor einem Nomen (pencil case): your." },
+        { "type": "choice", "id": "u2-ps-09", "question": "That pencil case is ___.", "options": ["your", "yours", "you're"], "correct": 1, "hint": "Allein am Satzende: yours." },
+        { "type": "choice", "id": "u2-ps-10", "question": "Our school is older than ___.", "options": ["their", "theirs", "them"], "correct": 1, "hint": "Ohne Nomen danach: theirs." },
+        { "type": "fix", "id": "u2-ps-11", "sentence": "This bag is my.", "answers": ["This bag is mine."], "hint": "Ohne Nomen danach: mine." },
+        { "type": "fix", "id": "u2-ps-12", "sentence": "Is this hers book?", "answers": ["Is this her book?"], "hint": "Vor dem Nomen: her book." },
+        { "type": "order", "id": "u2-ps-13", "words": ["is", "Whose", "this", "bag"], "answers": ["Whose bag is this"], "hint": "Whose + Nomen + is + this?" }
+      ]
+    }
+  ]
+}
